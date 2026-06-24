@@ -2,7 +2,7 @@
 
 Análise do impacto da concentração de empresas de Tecnologia da Informação e Comunicação (TIC) sobre a geração de empregos digitais no Brasil utilizando microdados do CAGED.
 
-Este projeto foi desenvolvido como parte de um teste técnico para a Softex e investiga como a especialização regional em TIC influencia a absorção de profissionais de tecnologia e os diferenciais salariais no mercado formal brasileiro.
+Este projeto investiga como a especialização regional em TIC influencia a absorção de profissionais de tecnologia e os diferenciais salariais no mercado formal brasileiro.
 
 ---
 
@@ -39,9 +39,7 @@ Bases utilizadas:
 - Diretório CNAE 2.0
 - Diretório de Unidades Federativas
 
-Período analisado:
-
-- 2015 a 2019
+Período analisado: 2019
 
 ---
 
@@ -154,7 +152,7 @@ Entretanto, o diferencial salarial apresenta forte desigualdade regional, concen
 
 ## Principais Conclusões
 
-- A concentração do setor TIC no Brasil é fortemente assimétrica.
+- A concentração do setor TIC no Brasil é assimétrica.
 - Estados mais especializados em TIC apresentam maior geração de empregos digitais.
 - Existe associação positiva entre especialização regional e absorção de profissionais de tecnologia.
 - O mercado digital brasileiro apresenta forte concentração geográfica de oportunidades.
